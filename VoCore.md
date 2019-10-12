@@ -26,8 +26,10 @@ Without this things like Chromecast will not work.
 
 run this as root on the shell 
 
-```uci set firewall.@zone[1].device="tun0"
+```
+uci set firewall.@zone[1].device="tun0"
 uci commit firewall
-service firewall restart   ```
+service firewall restart   
+```
 
 that will assign the vpn interface to the wan-zone in the firewall
