@@ -1,5 +1,7 @@
 # VoCore
 
+I'm using a vocore as a vpn'd wifi access point in one location. the wifi antenna is tiny and the reception is according to that, but it works great short range and is extremely stable. 
+
 ## allow wifi clients to talk to each other
 
 By default the openwrt install will isolate the wifi. the setting to un-isolate it does not work on its own, since it depends on another setting (enabling multicast to unicast), but setting that will implicitly un-isolate the network.
@@ -19,3 +21,13 @@ config interface 'lan'
 ```
 
 Without this things like Chromecast will not work. 
+
+## use openvpn as a normal nat exit gateway
+
+run this as root on the shell 
+
+```uci set firewall.@zone[1].device="tun0"
+uci commit firewall
+service firewall restart   ```
+
+that will assign the vpn interface to the wan-zone in the firewall
