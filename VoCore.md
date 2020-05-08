@@ -1,5 +1,3 @@
-# VoCore
-
 I'm using a vocore as a vpn'd wifi access point in one location. the wifi antenna is tiny and the reception is according to that, but it works great short range and is extremely stable. 
 
 ## allow wifi clients to talk to each other
