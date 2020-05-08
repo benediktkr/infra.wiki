@@ -1,5 +1,3 @@
-# inkyphat
-
 ## Links
 
 * [inkyphat module reference](http://docs.pimoroni.com/inkyphat/#module-inkyphat)
